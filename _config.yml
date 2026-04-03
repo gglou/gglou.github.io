@@ -1,0 +1,63 @@
+title: "G Blog"
+description: "Technical writings on software engineering, systems, and computer science."
+author:
+  name: "George Christoglou"
+  email: ""
+  github: "gglou"
+
+baseurl: ""
+url: "https://gglou.github.io"
+
+# Build settings
+theme: null
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:year/:month/:day/:title/
+
+sass:
+  silence_deprecations:
+    - import
+    - global-builtin
+    - color-functions
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+# Pagination
+plugins:
+  - jekyll-paginate
+  - jekyll-feed
+  - jekyll-seo-tag
+
+paginate: 10
+paginate_path: "/page:num/"
+
+# Collections
+collections:
+  posts:
+    output: true
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "gglou"
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .git
+  - node_modules
+
+# Feed
+feed:
+  path: /feed.xml

@@ -1,0 +1,71 @@
+// Rouge syntax highlighting — Catppuccin Mocha palette
+// Applied on top of the dark pre background (#1e1e2e)
+
+.highlight {
+  background: $color-pre-bg;
+  border-radius: 6px;
+  margin: 1.5em 0;
+
+  pre {
+    margin: 0;
+    border-radius: 6px;
+  }
+
+  // Line numbers table layout
+  table {
+    width: 100%;
+    display: table;
+    border: none;
+    margin: 0;
+
+    td {
+      border: none;
+      padding: 0;
+      background: none;
+    }
+
+    .gutter {
+      padding: 1.25em 0.75em 1.25em 1.25em;
+      user-select: none;
+      color: #45475a;
+      text-align: right;
+      white-space: pre;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+
+    .code {
+      padding: 1.25em 1.5em 1.25em 0.5em;
+      white-space: pre;
+      overflow-x: auto;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+  }
+
+  // Token colors
+  .c, .c1, .cm, .cs  { color: #6c7086; font-style: italic; }   // comments
+  .k, .kd, .kn, .kp, .kr, .kc { color: #cba6f7; font-weight: 600; } // keywords
+  .kt                 { color: #89dceb; }                        // keyword types
+  .s, .s1, .s2, .sa, .sb, .sc, .sd, .se, .sh, .si, .sx, .sr, .ss { color: #a6e3a1; } // strings
+  .n                  { color: $color-pre-text; }                // names
+  .na                 { color: #89b4fa; }                        // attr names
+  .nb                 { color: #fab387; }                        // builtin names
+  .nc                 { color: #89dceb; }                        // class names
+  .nf                 { color: #89b4fa; }                        // function names
+  .ni                 { color: $color-pre-text; }
+  .nn                 { color: #89dceb; }                        // namespace
+  .no                 { color: #fab387; }                        // constants
+  .nt                 { color: #f38ba8; }                        // html tags
+  .nv, .vi, .vc, .vg  { color: #cdd6f4; }                       // variables
+  .o, .ow             { color: #89dceb; }                        // operators
+  .p                  { color: $color-pre-text; }                // punctuation
+  .m, .mi, .mf, .mh, .mo { color: #fab387; }                    // numbers
+  .l, .ld, .ll        { color: #a6e3a1; }                        // literals
+  .gi                 { color: #a6e3a1; }                        // diff inserted
+  .gd                 { color: #f38ba8; }                        // diff deleted
+  .gh, .gu            { color: #89b4fa; font-weight: 600; }      // diff headings
+  .ge                 { font-style: italic; }
+  .gs                 { font-weight: 600; }
+  .err                { color: #f38ba8; }
+}
